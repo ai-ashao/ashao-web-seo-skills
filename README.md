@@ -4,7 +4,7 @@ Web building and SEO Skills curated by [ashao](https://github.com/ai-ashao).
 
 This repository keeps only workflows that benefit from fixed evidence contracts, deterministic validation, or a genuinely separate decision stage. More Skills are not inherently better; unnecessary Skills constrain normal model reasoning and create routing overlap.
 
-## Active Skills (9)
+## Active Skills (10)
 
 | Skill | Core question |
 |---|---|
@@ -15,6 +15,7 @@ This repository keeps only workflows that benefit from fixed evidence contracts,
 | `reference-website-builder` | **HOW** should reference patterns be analyzed, prototyped, or adapted? |
 | `ui-art-direction-loop` | **POLISH** which visible UI problems remain after independent screenshot review, fixes, and same-scene rechecks? |
 | `technical-seo-audit` | **CRAWL** can search engines correctly discover/crawl/index the public surface? |
+| [`geo-skill`](skills/geo-skill/) | Can AI search crawlers reach the site, and what evidence shows citations, tool recommendations or referral conversions? |
 | `helpful-value-audit` | **VALUE** does the page genuinely complete the user's task? |
 | `web-asset-pipeline` | **ASSETS** how should production visuals be prepared, tracked, and integrated? |
 
@@ -24,7 +25,7 @@ This repository keeps only workflows that benefit from fixed evidence contracts,
 - `competitive-ui-reverse-engineering` -> `reference-website-builder` analyze mode.
 - `adapt-reference-site` -> `reference-website-builder` adapt mode.
 - `website-audit-scorecard` -> retired; use specialist audits and normal model synthesis instead of another aggregate score.
-- `ai-citation-research` -> retired from the core set; run as ad-hoc research unless recurring measurement justifies a dedicated workflow.
+- `ai-citation-research` -> retired. For AI search audits and recurring citation measurement, use `geo-skill`.
 
 ## Default workflow
 

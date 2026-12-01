@@ -4,7 +4,7 @@
 
 这个仓库只保留**真正需要固定流程、证据契约或确定性脚本**的 Skill。目标不是让 Skill 越多越好，而是让 AI 在关键决策上少犯重复错误，同时保留正常推理空间。
 
-## 活跃 Skill（9 个）
+## 活跃 Skill（10 个）
 
 | Skill | 只回答什么 | 什么时候用 |
 |---|---|---|
@@ -15,6 +15,7 @@
 | `reference-website-builder` | **HOW**：参考页怎么分析、做原型、迁入真实项目？ | UI/交互/参考站任务 |
 | `ui-art-direction-loop` | **POLISH**：已有界面还剩哪些视觉问题，修复后是否收口？ | 固定截图、只看截图的美术子 Agent、修改与原场景复查 |
 | `technical-seo-audit` | **CRAWL**：搜索引擎能否正确发现、抓取、索引？ | 上线/迁移/技术 SEO 审计 |
+| [`geo-skill`](skills/geo-skill/) | AI 搜索能否抓取网站，哪些页面被引用、推荐或带来转化？ | 排查 AI 爬虫访问、研究推荐场景、复测引用和引荐转化 |
 | `helpful-value-audit` | **VALUE**：页面是否真的解决用户任务？ | 工具页质量/竞品页差距 |
 | `web-asset-pipeline` | **ASSETS**：视觉素材如何安全、轻量、可追踪地上线？ | 需要处理生产素材时 |
 
@@ -24,7 +25,7 @@
 - `competitive-ui-reverse-engineering` → 合并进 `reference-website-builder` 的 `analyze` mode。
 - `adapt-reference-site` → 合并进 `reference-website-builder` 的 `adapt` mode。
 - `website-audit-scorecard` → 移除；综合判断由 AI 基于 specialist audits 完成，不再制造额外总分。
-- `ai-citation-research` → 移出核心 Skill 集；需要时作为普通研究任务执行，避免过早流程化。
+- `ai-citation-research` → 已移除。AI 搜索审计和持续引用监测使用 `geo-skill`。
 
 ## 推荐工作流
 
