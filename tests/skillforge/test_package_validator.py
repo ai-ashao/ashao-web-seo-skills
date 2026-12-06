@@ -469,6 +469,7 @@ class CurrentRepositorySkillTests(unittest.TestCase):
         skills_root = repository_root / "skills"
         expected = {
             "competitor-seo-page-pool",
+            "design-skill",
             "geo-skill",
             "helpful-value-audit",
             "pain-mining",

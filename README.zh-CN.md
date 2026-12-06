@@ -4,7 +4,7 @@
 
 这个仓库只保留**真正需要固定流程、证据契约或确定性脚本**的 Skill。目标不是让 Skill 越多越好，而是让 AI 在关键决策上少犯重复错误，同时保留正常推理空间。
 
-## 活跃 Skill（10 个）
+## 活跃 Skill（11 个）
 
 | Skill | 只回答什么 | 什么时候用 |
 |---|---|---|
@@ -13,6 +13,7 @@
 | `serp-siege` | **WHAT**：哪些 Page Families / SEO MVP 页面先做？ | 方向已经决定 |
 | `competitor-seo-page-pool` | **POOL**：竞品导出中哪些 canonical intent 应建设、优化、审查或延后，开发顺序是什么？ | 已有 Top Pages / Positions 等结构化导出，需要可复跑页池 |
 | `reference-website-builder` | **HOW**：参考页怎么分析、做原型、迁入真实项目？ | UI/交互/参考站任务 |
+| [`design-skill`](skills/design-skill/) | 工具页如何把输入、可信结果和下一步操作放在同一工作区？ | 设计、实现或评审计算器、实时诊断和数据工作台 |
 | `ui-art-direction-loop` | **POLISH**：已有界面还剩哪些视觉问题，修复后是否收口？ | 固定截图、只看截图的美术子 Agent、修改与原场景复查 |
 | `technical-seo-audit` | **CRAWL**：搜索引擎能否正确发现、抓取、索引？ | 上线/迁移/技术 SEO 审计 |
 | [`geo-skill`](skills/geo-skill/) | AI 搜索能否抓取网站，哪些页面被引用、推荐或带来转化？ | 排查 AI 爬虫访问、研究推荐场景、复测引用和引荐转化 |

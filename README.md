@@ -4,7 +4,7 @@ Web building and SEO Skills curated by [ashao](https://github.com/ai-ashao).
 
 This repository keeps only workflows that benefit from fixed evidence contracts, deterministic validation, or a genuinely separate decision stage. More Skills are not inherently better; unnecessary Skills constrain normal model reasoning and create routing overlap.
 
-## Active Skills (10)
+## Active Skills (11)
 
 | Skill | Core question |
 |---|---|
@@ -13,6 +13,7 @@ This repository keeps only workflows that benefit from fixed evidence contracts,
 | `serp-siege` | **WHAT** Page Families and SEO MVP entrances should be built first? |
 | `competitor-seo-page-pool` | **POOL** which canonical page intents from supplied competitor exports should be built, optimized, reviewed, or deferred, and in what reproducible order? |
 | `reference-website-builder` | **HOW** should reference patterns be analyzed, prototyped, or adapted? |
+| [`design-skill`](skills/design-skill/) | How should an interactive tool connect its inputs, measured or calculated results, and next action in one workspace? |
 | `ui-art-direction-loop` | **POLISH** which visible UI problems remain after independent screenshot review, fixes, and same-scene rechecks? |
 | `technical-seo-audit` | **CRAWL** can search engines correctly discover/crawl/index the public surface? |
 | [`geo-skill`](skills/geo-skill/) | Can AI search crawlers reach the site, and what evidence shows citations, tool recommendations or referral conversions? |
