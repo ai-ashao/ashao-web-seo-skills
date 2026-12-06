@@ -3,7 +3,7 @@ name: design-skill
 description: Design, implement or audit interactive web-tool interfaces where inputs, measured or calculated results, and the next user action need to work together. 适用于工具站工作台、计算器、实时诊断、数据图表的布局、指标呈现与交互验收。
 ---
 
-# 工具界面设计 · v1.1
+# 工具界面设计 · v1.2
 
 从用户来这里要做的事出发，让他们能完成一次操作、看懂结果并决定下一步。
 
@@ -30,6 +30,8 @@ description: Design, implement or audit interactive web-tool interfaces where in
 ## 实现与验收
 
 针对实际功能处理初始、操作中、完成、重置以及会发生的失败状态。实时工具关注失焦、暂停、样本不足与清理监听器；表单工具关注无效输入与旧结果。沿用现有技术栈，依据采样频率、可读性及可访问性选择渲染方式。
+
+优化已上线工具时，先在现网复现一个具体任务，记下入口、起始状态、视口和用户在哪一步需要折返。改后用相同条件重走一次。
 
 实现后用正常入口操作，核对一个结果的来源或算例，并在桌面和小屏检查初始与结果状态。修复影响主要任务的问题后，用相同输入、状态和视口复查。说明看到了什么、操作验证了什么、哪些仍需真机或其他环境确认。评审和概念任务按各自交付范围收口。[验收清单](references/review-checklist.md)
 
